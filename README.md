@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Guilherme-Kaua">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=550&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Construindo+aplica%C3%A7%C3%B5es+robustas+com+Java%2C+Python+e+JS;Sempre+aprendendo+e+evoluindo+no+Back-end!" alt="Apresentação animada" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=550&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas; Construindo+aplica%C3%A7%C3%B5es+robustas+com+Java%2C+Python+e+JS;Sempre+aprendendo+e+evoluindo+no+Back-end!" alt="Apresentação animada" />
   </a>
 </p>
 
