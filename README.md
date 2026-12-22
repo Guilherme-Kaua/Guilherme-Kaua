@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=170&section=header&text=Guilherme%20Kau%C3%A3&fontSize=42&fontColor=f8f8f2&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Foco%20em%20Back-end&descAlignY=60&descSize=18" alt="Banner Guilherme Kauã" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=170&section=header&text=Guilherme%20Kau%C3%A3&fontSize=42&fontColor=f8f8f2&fontAlignY=38&desc=Desenvolvedor%20Back-end%20%26%20Full-Stack%20%7C%20ADS%20no%20IFPB&descAlignY=60&descSize=17" alt="Banner Guilherme Kauã" />
 </div>
 
 <p align="center">
   <a href="https://github.com/Guilherme-Kaua">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=550&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas; Construindo+aplica%C3%A7%C3%B5es+robustas+com+Java%2C+Python+e+JS;Sempre+aprendendo+e+evoluindo+no+Back-end!" alt="Apresentação animada" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPB+%E2%80%A2+6%C2%BA+per%C3%ADodo;Foco+em+Back-end%2C+APIs+REST+e+Bancos+de+Dados;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Apresentação animada" />
   </a>
 </p>
 
@@ -22,11 +22,21 @@
 
 ## 👨‍💻 Sobre Mim
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**, em constante evolução como desenvolvedor Full-Stack.
-- ⚙️ Tenho interesse especial em **Back-end**, focado em escrever código limpo, eficiente e bem estruturado.
-- 🚀 Atualmente aprimorando minhas habilidades em **Java**, **Python** e **JavaScript** para construir aplicações cada vez mais robustas.
-- 💬 Fique à vontade para trocar ideia ou perguntar sobre **Java** e **Python**!
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB** (6º período · Santa Rita/PB).
+- ⚙️ Foco em **Back-end**, **APIs REST**, **bancos de dados relacionais**, **arquitetura modular** e **testes automatizados**.
+- 🚀 Desenvolvendo projetos práticos com **Java**, **Python (FastAPI)**, **JavaScript/React** e **Node.js**.
+- 🌎 Inglês **intermediário** · Aberto a oportunidades de **Estágio em Desenvolvimento de Software** (remoto).
 - 📫 Contato direto: [guilherme.kaua.matos@gmail.com](mailto:guilherme.kaua.matos@gmail.com)
+
+---
+
+## 🚀 Projetos em Destaque
+
+| Projeto | Stack | Destaques |
+| :--- | :--- | :--- |
+| [**BOT-BRIEF**](https://github.com/Guilherme-Kaua/BOT-BRIEF) | `Python` · `FastAPI` · `SQLite` · `Pytest` | Organizador de arquivos para Windows com API local de **34 rotas**, painel web/desktop, detecção de duplicados, desfazer ações e **38 testes automatizados**. |
+| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `Maven` | Gerenciador desktop de tarefas e eventos com persistência em XML (`XStream`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
+| [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
 
 ---
 
@@ -37,6 +47,7 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
@@ -44,20 +55,23 @@
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
 </p>
 
-### Banco de Dados & Infraestrutura
+### Bancos de Dados & Infraestrutura
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-### Ferramentas & IDEs
+### Testes, Ferramentas & IDEs
 <p>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
   <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Apache Maven" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -71,7 +85,7 @@
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Kaua&show_icons=true&theme=dracula&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de Guilherme Kauã" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Kaua&show_icons=true&theme=dracula&hide_border=true&count_private=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20no%20GitHub" alt="Estatísticas no GitHub de Guilherme Kauã" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Kaua&layout=compact&langs_count=6&theme=dracula&hide_border=true&hide=html,css,batchfile&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
