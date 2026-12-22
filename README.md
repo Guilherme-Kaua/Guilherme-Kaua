@@ -1,48 +1,97 @@
-<h1 align="center">Olá 👋, eu sou Guilherme Kauã</h1>
-<h3 align="center">Um Desenvolvedor Full-Stack em formação</h3>
-<h4 align="center">Atualmente na Faculdade de Análise e Desenvolvimento de Sistemas</h4>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=170&section=header&text=Guilherme%20Kau%C3%A3&fontSize=42&fontColor=f8f8f2&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Foco%20em%20Back-end&descAlignY=60&descSize=18" alt="Banner Guilherme Kauã" />
+</div>
 
 <p align="center">
   <a href="https://github.com/Guilherme-Kaua">
-    <img src="https://komarev.com/ghpvc/?username=Guilherme-Kaua&label=Profile%20views&color=0e75b6&style=flat-square" alt="Contador de visualizações do perfil" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=550&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Construindo+aplica%C3%A7%C3%B5es+robustas+com+Java%2C+Python+e+JS;Sempre+aprendendo+e+evoluindo+no+Back-end!" alt="Apresentação animada" />
   </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-kau%C3%A3-matos-da-silva-a410162b3/" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:guilherme.kaua.matos@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Guilherme-Kaua&label=VISITAS&color=bd93f9&style=for-the-badge" alt="Contador de visualizações do perfil" />
 </p>
 
 ---
 
 ## 👨‍💻 Sobre Mim
 
--  Atualmente estou aprimorando minhas habilidades em **Java** e **Javascript** para construir aplicações mais robustas.
--  Tenho um interesse especial em **BackEnd**, buscando sempre criar códigos que sejam mais eficientes e inteligentes.
--  Fique à vontade para me perguntar sobre **Java, Python!**
--  Você pode me encontrar no email: **guilherme.kaua.matos@gmail.com** ---
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**, em constante evolução como desenvolvedor Full-Stack.
+- ⚙️ Tenho interesse especial em **Back-end**, focado em escrever código limpo, eficiente e bem estruturado.
+- 🚀 Atualmente aprimorando minhas habilidades em **Java**, **Python** e **JavaScript** para construir aplicações cada vez mais robustas.
+- 💬 Fique à vontade para trocar ideia ou perguntar sobre **Java** e **Python**!
+- 📫 Contato direto: [guilherme.kaua.matos@gmail.com](mailto:guilherme.kaua.matos@gmail.com)
 
-## 🛠️ Minha Caixa de Ferramentas Tecnológica
+---
 
-Aqui estão algumas das principais tecnologias e ferramentas com as quais trabalho. Estou sempre explorando novas tecnologias para expandir meu conhecimento!
+## 🛠️ Tecnologias & Ferramentas
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,java,python,spring,mysql,git,github,idea,vscode&perline=6" />
-  </a>
+### Back-end
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
+
+### Front-end
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+</p>
+
+### Banco de Dados & Infraestrutura
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+### Ferramentas & IDEs
+<p>
+  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Apache Maven" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://custom-icon-badges.demolab.com/badge/VS_Code-007ACC?style=for-the-badge&logo=vsc&logoColor=white" alt="VS Code" />
 </p>
 
 ---
 
-## 📊 Minhas Estatísticas no GitHub
+## 📊 Estatísticas no GitHub
 
-Estas são minhas estatísticas de contribuição e as linguagens que mais utilizo nos meus projetos públicos.
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Kaua&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de Guilherme Kauã" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Kaua&layout=compact&langs_count=6&theme=dracula&hide_border=true&hide=html,css,batchfile&locale=pt-br" alt="Linguagens mais usadas" />
+</div>
 
-<p align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Kaua&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Kaua&layout=compact&langs_count=8&theme=dracula&hide=html,css&show_icons=true"/> </p>
+<div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=Guilherme-Kaua&theme=dracula&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+</div>
+
+---
 
 ## 📫 Conecte-se Comigo
 
-
 <p align="center">
-  <a href="mailto:guilherme.kaua.matos@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
   <a href="https://www.linkedin.com/in/guilherme-kau%C3%A3-matos-da-silva-a410162b3/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:guilherme.kaua.matos@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=100&section=footer" alt="Rodapé" />
+</div>
