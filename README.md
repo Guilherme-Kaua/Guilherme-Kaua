@@ -31,7 +31,6 @@
 | Projeto | Stack | Destaques |
 | :--- | :--- | :--- |
 | [**BOT-BRIEF**](https://github.com/Guilherme-Kaua/BOT-BRIEF) | `Python` · `FastAPI` · `SQLite` · `Pytest` | Organizador de arquivos para Windows com API local de **34 rotas**, painel web/desktop, detecção de duplicados, desfazer ações e **38 testes automatizados**. |
-| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `Maven` | Gerenciador desktop de tarefas e eventos com persistência em XML (`XStream`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
 | [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) · [Demo](https://guilherme-kaua.github.io/lista-precos/) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
 
 ---
@@ -41,6 +40,7 @@
 | Projeto | Stack | Destaques |
 | :--- | :--- | :--- |
 | [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para vidraçaria e esquadrias — projeto de extensão do IFPB com cliente real (Alumiportas), em que participei como DEV na equipe. |
+| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `Maven` | Gerenciador desktop de tarefas e eventos com persistência em XML (`XStream`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
 
 ---
 
