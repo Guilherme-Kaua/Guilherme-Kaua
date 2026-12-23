@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Guilherme-Kaua">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPB+%E2%80%A2+6%C2%BA+per%C3%ADodo;Foco+em+Back-end%2C+APIs+REST+e+Bancos+de+Dados;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPB+%E2%80%A2+6%C2%BA+per%C3%ADodo;Foco+em+Back-end%2C+APIs+REST+e+Bancos+de+Dados;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Apresentação animada" />
   </a>
 </p>
 
@@ -20,9 +20,9 @@
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB** (6º período · Santa Rita/PB).
 - ⚙️ Foco em **Back-end**, **APIs REST**, **bancos de dados relacionais**, **arquitetura modular** e **testes automatizados**.
-- 🚀 Desenvolvendo projetos práticos com **Java**, **Python (FastAPI)**, **JavaScript/React** e **Node.js**.
+- 🚀 Desenvolvendo projetos práticos com **Java/Spring**, **Python/FastAPI**, **JavaScript/React** e **Node.js**.
 - 🌎 Inglês **intermediário** · Aberto a oportunidades de **Estágio em Desenvolvimento de Software** (remoto).
-- 📫 Contato direto: [guilherme.kaua.matos@gmail.com](mailto:guilherme.kaua.matos@gmail.com)
+- 📫 Contato direto: [guilherme.kaua.matos@gmail.com](mailto:guilherme.kaua.matos@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-kaua-matos/)
 
 ---
 
@@ -32,7 +32,7 @@
 | :--- | :--- | :--- |
 | [**BOT-BRIEF**](https://github.com/Guilherme-Kaua/BOT-BRIEF) | `Python` · `FastAPI` · `SQLite` · `Pytest` | Organizador de arquivos para Windows com API local de **34 rotas**, painel web/desktop, detecção de duplicados, desfazer ações e **38 testes automatizados**. |
 | [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `Maven` | Gerenciador desktop de tarefas e eventos com persistência em XML (`XStream`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
-| [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
+| [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) · [Demo](https://guilherme-kaua.github.io/lista-precos/) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
 
 ---
 
