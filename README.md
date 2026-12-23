@@ -36,6 +36,14 @@
 
 ---
 
+## 🤝 Projetos em equipe
+
+| Projeto | Stack | Destaques |
+| :--- | :--- | :--- |
+| [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para vidraçaria e esquadrias — projeto de extensão do IFPB com cliente real (Alumiportas), em que participei como DEV na equipe. |
+
+---
+
 ## 🛠️ Tecnologias & Ferramentas
 
 ### Back-end
