@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=170&section=header&text=Guilherme%20Kau%C3%A3&fontSize=42&fontColor=f8f8f2&fontAlignY=38&desc=Desenvolvedor%20Back-end%20e%20Full-Stack%20%7C%20ADS%20no%20IFPB&descAlignY=60&descSize=17" alt="Banner Guilherme Kauã" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,55:3d4675,100:6e44b8&height=170&section=header&text=Guilherme%20Kau%C3%A3&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Back-end%20Java%20%7C%20Spring%20Boot%20%E2%80%A2%20Python%2FFastAPI%20%7C%20ADS%20(IFPB)&descAlignY=62&descSize=16" alt="Banner Guilherme Kauã" />
 </div>
 
 <p align="center">
   <a href="https://github.com/Guilherme-Kaua">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+no+IFPB+%E2%80%A2+6%C2%BA+per%C3%ADodo;Foco+em+Back-end%2C+APIs+REST+e+Bancos+de+Dados;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=640&lines=Estudante+de+ADS+no+IFPB+%E2%80%A2+6%C2%BA+per%C3%ADodo;Foco+em+Java%2FSpring+Boot%2C+APIs+REST+e+PostgreSQL;Est%C3%A1gio+em+TI+%E2%80%A2+Remoto+ou+Jo%C3%A3o+Pessoa%2FPB+e+regi%C3%A3o" alt="Apresentação animada" />
   </a>
 </p>
 
@@ -18,10 +18,9 @@
 
 ## 👨‍💻 Sobre Mim
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB** (6º período · Santa Rita/PB).
-- ⚙️ Foco em **Back-end**, **APIs REST**, **bancos de dados relacionais**, **arquitetura modular** e **testes automatizados**.
-- 🚀 Desenvolvendo projetos práticos com **Java/Spring**, **Python/FastAPI**, **JavaScript/React** e **Node.js**.
-- 🌎 Inglês **intermediário** · Aberto a oportunidades de **Estágio em Desenvolvimento de Software** (remoto).
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB** (6º período · Santa Rita/PB, conclusão prevista em out/2027).
+- ☕ Foco principal em **Back-end com Java e Spring Boot**, além de experiência prática com **Python/FastAPI**, **TypeScript/React**, **APIs REST**, **bancos relacionais**, **Docker** e **testes automatizados**.
+- 🌎 Inglês **intermediário** · Buscando **Estágio em TI ou Desenvolvimento de Software** — **remoto**, ou **híbrido/presencial em João Pessoa/PB e região**.
 - 📫 Contato direto: [guilherme.kaua.matos@gmail.com](mailto:guilherme.kaua.matos@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guilherme-kaua-matos/)
 
 ---
@@ -30,17 +29,10 @@
 
 | Projeto | Stack | Destaques |
 | :--- | :--- | :--- |
-| [**BOT-BRIEF**](https://github.com/Guilherme-Kaua/BOT-BRIEF) | `Python` · `FastAPI` · `SQLite` · `Pytest` | Organizador de arquivos para Windows com API local de **34 rotas**, painel web/desktop, detecção de duplicados, desfazer ações e **38 testes automatizados**. |
-| [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) · [Demo](https://guilherme-kaua.github.io/lista-precos/) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
-
----
-
-## 🤝 Projetos em equipe
-
-| Projeto | Stack | Destaques |
-| :--- | :--- | :--- |
-| [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) · [Minhas PRs](https://github.com/ADS-IFPB-SR/alumigest/pulls?q=is%3Apr+author%3AGuilherme-Kaua+is%3Amerged) | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para vidraçaria e esquadrias com cliente real (Alumiportas — projeto de extensão do IFPB). **29 PRs mergeados**: autenticação JWT + migrations Flyway, reserva e baixa transacional de estoque, geração de PDFs/etiquetas térmicas e suíte de testes E2E. |
-| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `JPA/Hibernate` · `Maven` | Gerenciador desktop de tarefas, subtarefas e eventos com persistência em JPA/Hibernate (`H2`), XML (`XStream`) e JSON (`Gson`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
+| [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) · [Minhas PRs](https://github.com/ADS-IFPB-SR/alumigest/pulls?q=is%3Apr+author%3AGuilherme-Kaua+is%3Amerged) *(equipe · IFPB)* | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para cliente real (Alumiportas — projeto de extensão do IFPB). **29 PRs mergeados**: autenticação JWT + migrations Flyway, reserva e baixa transacional de estoque, geração de PDFs/etiquetas térmicas e suíte de testes E2E. |
+| [**BOT-BRIEF**](https://github.com/Guilherme-Kaua/BOT-BRIEF) | `Python` · `FastAPI` · `SQLite` · `Pytest` | Organizador de arquivos para Windows com API local de **34 rotas**, painel web/desktop, detecção de duplicados, desfazer ações, CI no GitHub Actions e **38 testes automatizados**. |
+| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) *(equipe · IFPB)* | `Java` · `Swing` · `JPA/Hibernate` · `Maven` | Gerenciador desktop de tarefas, subtarefas e eventos com persistência em JPA/Hibernate (`H2`), XML (`XStream`) e JSON (`Gson`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
+| [**lista-precos**](https://github.com/Guilherme-Kaua/lista-precos) · [Demo](https://guilherme-kaua.github.io/lista-precos/) | `React` · `Vite` · `JavaScript` | Aplicação mobile-first publicada no GitHub Pages para consulta rápida de preços por categoria, busca e ordenação — criada para substituir planilhas no uso diário. |
 
 ---
 
@@ -57,6 +49,7 @@
 
 ### Front-end
 <p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
@@ -97,15 +90,6 @@
   <img height="170" src="https://streak-stats.demolab.com?user=Guilherme-Kaua&theme=dracula&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
 </div>
 
----
-
-## 📫 Conecte-se Comigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-kaua-matos/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-  <a href="mailto:guilherme.kaua.matos@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=100&section=footer" alt="Rodapé" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,55:3d4675,100:6e44b8&height=100&section=footer" alt="Rodapé" />
 </div>
