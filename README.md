@@ -39,8 +39,8 @@
 
 | Projeto | Stack | Destaques |
 | :--- | :--- | :--- |
-| [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para vidraçaria e esquadrias — projeto de extensão do IFPB com cliente real (Alumiportas), em que participei como DEV na equipe. |
-| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `Maven` | Gerenciador desktop de tarefas e eventos com persistência em XML (`XStream`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
+| [**AlumiGest**](https://github.com/ADS-IFPB-SR/alumigest) · [Minhas PRs](https://github.com/ADS-IFPB-SR/alumigest/pulls?q=is%3Apr+author%3AGuilherme-Kaua+is%3Amerged) | `Java 21` · `Spring Boot 3` · `TypeScript` · `PostgreSQL` · `Docker` | Sistema de gestão para vidraçaria e esquadrias com cliente real (Alumiportas — projeto de extensão do IFPB). **29 PRs mergeados**: autenticação JWT + migrations Flyway, reserva e baixa transacional de estoque, geração de PDFs/etiquetas térmicas e suíte de testes E2E. |
+| [**TO-DO-LIST**](https://github.com/Guilherme-Kaua/TO-DO-LIST) | `Java` · `Swing` · `JPA/Hibernate` · `Maven` | Gerenciador desktop de tarefas, subtarefas e eventos com persistência em JPA/Hibernate (`H2`), XML (`XStream`) e JSON (`Gson`), relatórios em PDF (`iText`) e envio de e-mails (`Jakarta Mail`). |
 
 ---
 
