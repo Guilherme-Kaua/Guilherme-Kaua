@@ -89,8 +89,8 @@
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Kaua&show_icons=true&theme=dracula&hide_border=true&count_private=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20no%20GitHub" alt="Estatísticas no GitHub de Guilherme Kauã" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Kaua&layout=compact&langs_count=6&theme=dracula&hide_border=true&hide=html,css,batchfile&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="./profile/stats.svg" alt="Estatísticas no GitHub de Guilherme Kauã" />
+  <img height="170" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 </div>
 
 <div align="center">
